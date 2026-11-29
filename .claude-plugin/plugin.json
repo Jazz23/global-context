@@ -1,5 +1,5 @@
 {
   "name": "global-context",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Injects personal context into every Claude Code session via a SessionStart hook."
 }
